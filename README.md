@@ -6,7 +6,7 @@ Libraries, tools, apps, and learning material for [Effect](https://effect.websit
 
 Effect 4 is the current major. The list is split by it: Effect v4 core is what ships with Effect 4, Ecosystem libraries are third-party packages that work next to it, and Effect v3 legacy holds the packages that were merged into core plus libraries still pinned to `effect@3`. Tools, apps, examples, and learning resources follow.
 
-<img src="assets/pills/updated.svg" alt="Last updated 2026-11-16">
+<img src="assets/pills/updated.svg" alt="Last updated 2026-12-05">
 
 ## More
 
@@ -426,6 +426,7 @@ Third-party libraries that work next to Effect 4. An entry ending in <img src="a
 - <img src="assets/icons/github.svg" alt="GitHub"> [putdotio/putio-sdk-typescript](https://github.com/putdotio/putio-sdk-typescript) - SDK for the put.io API built on Effect, published as `@putdotio/sdk`.
 - <img src="assets/icons/github.svg" alt="GitHub"> [dmmulroy/herdr-ts-sdk](https://github.com/dmmulroy/herdr-ts-sdk) - Effect SDK for Herdr's local socket API.
 - <img src="assets/icons/github.svg" alt="GitHub"> [doeixd/effect-email](https://github.com/doeixd/effect-email) - Transactional email for Effect with typed messages, durable delivery, providers, policies, and an SMTP gateway.
+- <img src="assets/icons/github.svg" alt="GitHub"> [NeonTechSpace/Fluxerly.js](https://github.com/NeonTechSpace/Fluxerly.js) - Fluxer bot SDK (`@neontechspace/fluxerly`) with an Effect 4 entry point (`@neontechspace/fluxerly/effect`), typed REST and gateway access, prefix command routing, automatic sharding, and an in-memory test client. [Site](https://fluxerly.neontechspace.com/). <img src="assets/tags/v4.svg" alt="Effect v4">
 
 ### Authentication and authorization
 
