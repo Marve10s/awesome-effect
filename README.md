@@ -142,7 +142,7 @@ Third-party libraries that work next to Effect 4. An entry ending in <img src="a
 - <img src="assets/icons/github.svg" alt="GitHub"> [Aniket-508/foldocs](https://github.com/Aniket-508/foldocs) - Documentation site framework built on Foldkit. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [shadcn-labs/shadcn-effect](https://github.com/shadcn-labs/shadcn-effect) - shadcn/ui components ported to Effect UI, installable with the shadcn CLI. [Site](https://shadcn-effect.com).
 - <img src="assets/icons/github.svg" alt="GitHub"> [satisfies-labs/effect-kinetic](https://github.com/satisfies-labs/effect-kinetic) - Motion animations for Effect UI covering enter, exit, gestures, viewport, and scroll. <img src="assets/tags/v4.svg" alt="Effect v4">
-- <img src="assets/icons/github.svg" alt="GitHub"> [nstudio/ns-effect-ui](https://github.com/nstudio/ns-effect-ui) - NativeScript hosts that render Effect UI components as native views on iOS, Android, macOS, Windows, and Linux. <img src="assets/tags/v4.svg" alt="Effect v4">
+- <img src="assets/icons/github.svg" alt="GitHub"> [nstudio/ns-effect-ui](https://github.com/nstudio/ns-effect-ui) - NativeScript hosts that render Effect UI components as native views on iOS, Android, macOS, Windows, and Linux. Built against the archived standalone `@effect/ui` preview, not `effect/ui` from 4.2. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [tanvesh01/effect-swiftui](https://github.com/tanvesh01/effect-swiftui) - Renders Effect UI components in native SwiftUI apps on macOS and iOS. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [wardiclabs/wardic](https://github.com/wardiclabs/wardic) - Animation engine with Motion's API, with packages for the DOM, Solid, Three.js, and Foldkit. [Site](https://wardic.dev). <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [frondruntime/sorus](https://github.com/frondruntime/sorus) - Reactive state library whose `@frondruntime/sorus-effect` package builds models on Effect Schema classes. Formerly Pinna. <img src="assets/tags/v4.svg" alt="Effect v4">
@@ -424,6 +424,7 @@ Third-party libraries that work next to Effect 4. An entry ending in <img src="a
 - <img src="assets/icons/github.svg" alt="GitHub"> [ccntrq/git-jira-branch](https://github.com/ccntrq/git-jira-branch) - Manage git branches for Jira tickets.
 - <img src="assets/icons/npm.svg" alt="npm"> [@crustjs/effect](https://www.npmjs.com/package/@crustjs/effect) - Effect adapter for [Crust](https://github.com/chenxin-yan/crust) CLI command actions, contexts, and errors. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [sshkeda/task](https://github.com/sshkeda/task) - Multithreaded task runner for CI and scripts with observable runs, built for Effect and Bun. <img src="assets/tags/v4.svg" alt="Effect v4">
+- <img src="assets/icons/github.svg" alt="GitHub"> [SeeThruHead/forkyard](https://github.com/SeeThruHead/forkyard) - Runs several checkouts of one repo side by side, each with its own copy of the service stack at its own `*.localhost` URL. <img src="assets/tags/v4.svg" alt="Effect v4">
 
 ### Service SDKs and API clients
 
@@ -452,7 +453,7 @@ Third-party libraries that work next to Effect 4. An entry ending in <img src="a
 - <img src="assets/icons/github.svg" alt="GitHub"> [nmnmcc/ability](https://github.com/nmnmcc/ability) - CASL-inspired permission checks. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [yielded-dev/auth](https://github.com/yielded-dev/auth) - Authentication, sessions, and identity workflows for Effect, published as `@yielded/auth`. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [ndungujan23/effect-logto](https://github.com/ndungujan23/effect-logto) - Effect client for Logto with typed Management, Account, and Experience APIs and verified webhooks. <img src="assets/tags/v4.svg" alt="Effect v4">
-- <img src="assets/icons/github.svg" alt="GitHub"> [leaderiop/qadi](https://github.com/leaderiop/qadi) - Authorization engine for RBAC, ABAC, and ReBAC policies with explainable decisions, field-level permissions, and React, HTTP, SQL, and Effect UI integrations. <img src="assets/tags/v4.svg" alt="Effect v4">
+- <img src="assets/icons/github.svg" alt="GitHub"> [leaderiop/qadi](https://github.com/leaderiop/qadi) - Authorization engine for RBAC, ABAC, and ReBAC policies with explainable decisions, field-level permissions, and React, HTTP, and SQL integrations. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [monarcode/session-kit](https://github.com/monarcode/session-kit) - Schema-driven sessions for React with TanStack Router, React Router, Expo Router, and Next.js adapters, plus optional Effect support. [Site](https://session-kit.monarcode.dev). <img src="assets/tags/v4.svg" alt="Effect v4">
 
 ### Blockchain
@@ -701,7 +702,7 @@ Peer dependency stops at 3.x, or no commits since before the Effect 4 release ca
 ### Linting and code style
 
 - <img src="assets/icons/github.svg" alt="GitHub"> [Effect-TS/eslint-plugin](https://github.com/Effect-TS/eslint-plugin) - Official ESLint rules.
-- <img src="assets/icons/github.svg" alt="GitHub"> [Tradedal/biome-effect-linting-rules](https://github.com/Tradedal/biome-effect-linting-rules) - Biome Grit rules for Effect, published as `@tradedal/linteffect`.
+- <img src="assets/icons/github.svg" alt="GitHub"> [Tradedal/biome-effect-linting-rules](https://github.com/Tradedal/biome-effect-linting-rules) - Biome Grit rules for Effect, published as `linteffect`.
 - <img src="assets/icons/github.svg" alt="GitHub"> [mpsuesser/oxlint-plugin-effect](https://github.com/mpsuesser/oxlint-plugin-effect) - Opinionated oxlint plugin for <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [mpsuesser/effect-oxlint](https://github.com/mpsuesser/effect-oxlint) - Write oxlint custom rules with <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [cevr/effect-oxlint](https://github.com/cevr/effect-oxlint) - Strict, non-type-aware oxlint plugin that blocks Promise control flow and imperative failure handling in Effect code. <img src="assets/tags/v4.svg" alt="Effect v4">

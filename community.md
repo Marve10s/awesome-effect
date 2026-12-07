@@ -57,4 +57,5 @@ Each entry links to a public source. Names alone are not enough to be listed.
 - <img src="assets/icons/article.svg" alt="Article"> [Academind](https://effect.website/blog/this-week-in-effect/145) - AI-native education platform built on Cloudflare, Alchemy, Foldkit, and Effect.
 - <img src="assets/icons/article.svg" alt="Article"> [Seavium](https://effect.website/blog/this-week-in-effect/147) - Back office runs on an Effect backend.
 - <img src="assets/icons/article.svg" alt="Article"> [Tamery](https://effect.website/blog/this-week-in-effect/147) - Rewrote its codebase in Effect.
+- <img src="assets/icons/article.svg" alt="Article"> [Cloudflare](https://effect.website/blog/this-week-in-effect/147) - Eric Clemmons's Effect Days 2026 talk covers Cloudflare's adoption of Effect.
 - <img src="assets/icons/article.svg" alt="Article"> [blunders.ai](https://effect.website/blog/effect-ui) - Migrated from React to Foldkit, then to Effect UI and effect-machine.
