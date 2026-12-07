@@ -6,7 +6,7 @@ Libraries, tools, apps, and learning material for [Effect](https://effect.websit
 
 Effect 4 is the current major. The list is split by it: Effect v4 core is what ships with Effect 4, Ecosystem libraries are third-party packages that work next to it, and Effect v3 legacy holds the packages that were merged into core plus libraries still pinned to `effect@3`. Tools, apps, examples, and learning resources follow.
 
-<img src="assets/pills/updated.svg" alt="Last updated 2026-12-05">
+<img src="assets/pills/updated.svg" alt="Last updated 2026-12-07">
 
 ## More
 
@@ -57,9 +57,11 @@ Effect 4 is the current major. The list is split by it: Effect v4 core is what s
 - <img src="assets/icons/web.svg" alt="Website"> [Documentation (v3)](https://effect.website/docs/v3) - Docs for Effect 3.
 - <img src="assets/icons/web.svg" alt="Website"> [API reference (v4)](https://effect.website/docs/v4/api) - Generated API docs for Effect 4.
 - <img src="assets/icons/web.svg" alt="Website"> [API reference (v3)](https://effect.website/docs/v3/api) - Generated API docs for Effect 3.
+- <img src="assets/icons/web.svg" alt="Website"> [Effect UI](https://ui.effect.website) - Interactive guide to Effect UI, the frontend library in `effect/ui`, built with Effect UI itself.
 - <img src="assets/icons/article.svg" alt="Article"> [Blog](https://effect.website/blog) - Release notes, recaps, and announcements.
 - <img src="assets/icons/article.svg" alt="Article"> [Effect 4.0](https://effect.website/blog/releases/effect/40) - Release post with benchmarks against 3.x, the zero-dependency core, and the long-term support policy.
 - <img src="assets/icons/article.svg" alt="Article"> [Effect 4.1](https://effect.website/blog/releases/effect/41) - Release post covering the `effect/crypto` modules and HttpApi changes.
+- <img src="assets/icons/article.svg" alt="Article"> [Effect 4.2](https://effect.website/blog/releases/effect/42) - Release post introducing Effect UI, plus SQL batching, a view of what a fiber is waiting for, reusable path filters, and YAML parsing.
 - <img src="assets/icons/article.svg" alt="Article"> [Effect 4 release candidate announcement](https://effect.website/blog/releases/effect/40-rc) - August 2026 post that tagged the first RC and asked for a veto before 4.0 ships. Monthly recaps follow under [Effect v4 updates](https://effect.website/blog?category=effect-v4-updates).
 - <img src="assets/icons/article.svg" alt="Article"> [This Week in Effect](https://effect.website/blog?category=this-week-in-effect#blog-grid) - Weekly newsletter with releases, community projects, and events. Most entries in this list were first announced there.
 - <img src="assets/icons/web.svg" alt="Website"> [Community hub](https://effect.website/community-hub) - Meetup calendar, social links, and event submission form.
@@ -73,7 +75,7 @@ Effect 4 is the current major. The list is split by it: Effect v4 core is what s
 
 Published from the Effect-TS/effect monorepo at the shared v4 version. Packages that only exist for Effect 3 are under Effect v3 legacy.
 
-- <img src="assets/icons/npm.svg" alt="npm"> [effect](https://www.npmjs.com/package/effect) - The core library: Effect, Layer, Schema, Stream, Config, Metric, Cache, and more. In v4 it also holds what used to be separate packages under `effect/unstable/*`: ai, cli, cluster, devtools, eventlog, http, httpapi, jsonschema, observability, persistence, process, reactivity, rpc, schema, socket, sql, workflow, and workers.
+- <img src="assets/icons/npm.svg" alt="npm"> [effect](https://www.npmjs.com/package/effect) - The core library: Effect, Layer, Schema, Stream, Config, Metric, Cache, and more. In v4 it also holds what used to be separate packages under `effect/unstable/*`: ai, cli, cluster, devtools, eventlog, http, httpapi, jsonschema, observability, persistence, process, reactivity, rpc, schema, socket, sql, workflow, and workers. Since 4.2 it also ships Effect UI (`effect/ui`, `effect/ui/html`, `effect/ui/kit`), a frontend library built on the Elm Architecture.
 - <img src="assets/icons/npm.svg" alt="npm"> [@effect/platform-node](https://www.npmjs.com/package/@effect/platform-node) - Node.js implementations of the platform interfaces.
 - <img src="assets/icons/npm.svg" alt="npm"> [@effect/platform-bun](https://www.npmjs.com/package/@effect/platform-bun) - Bun implementations of the platform interfaces.
 - <img src="assets/icons/npm.svg" alt="npm"> [@effect/platform-browser](https://www.npmjs.com/package/@effect/platform-browser) - Browser implementations of the platform interfaces.
@@ -94,15 +96,22 @@ Published from the Effect-TS/effect monorepo at the shared v4 version. Packages 
 - <img src="assets/icons/npm.svg" alt="npm"> [@effect/ai-anthropic](https://www.npmjs.com/package/@effect/ai-anthropic) - Anthropic provider.
 - <img src="assets/icons/npm.svg" alt="npm"> [@effect/ai-openrouter](https://www.npmjs.com/package/@effect/ai-openrouter) - OpenRouter provider.
 - <img src="assets/icons/npm.svg" alt="npm"> [@effect/ai-openai-compat](https://www.npmjs.com/package/@effect/ai-openai-compat) - Provider for OpenAI-compatible APIs.
+- <img src="assets/icons/npm.svg" alt="npm"> [@effect/chat-slack](https://www.npmjs.com/package/@effect/chat-slack) - Slack adapter for `effect/chat`.
+- <img src="assets/icons/npm.svg" alt="npm"> [@effect/chat-discord](https://www.npmjs.com/package/@effect/chat-discord) - Discord adapter for `effect/chat`.
+- <img src="assets/icons/npm.svg" alt="npm"> [@effect/chat-whatsapp](https://www.npmjs.com/package/@effect/chat-whatsapp) - WhatsApp Cloud API adapter for `effect/chat`.
 - <img src="assets/icons/npm.svg" alt="npm"> [@effect/atom-react](https://www.npmjs.com/package/@effect/atom-react) - React bindings for the Atom reactive state module. The v3 predecessor is `@effect-atom/atom-react`, listed under Effect v3 legacy.
 - <img src="assets/icons/npm.svg" alt="npm"> [@effect/atom-solid](https://www.npmjs.com/package/@effect/atom-solid) - SolidJS bindings for Atom.
 - <img src="assets/icons/npm.svg" alt="npm"> [@effect/atom-vue](https://www.npmjs.com/package/@effect/atom-vue) - Vue bindings for Atom.
+- <img src="assets/icons/npm.svg" alt="npm"> [@effect/ui-native](https://www.npmjs.com/package/@effect/ui-native) - React Native Fabric host for `effect/ui` that renders native iOS, Android, and macOS views without React.
+- <img src="assets/icons/npm.svg" alt="npm"> [@effect/ui-opentui](https://www.npmjs.com/package/@effect/ui-opentui) - OpenTUI host that renders `effect/ui` components in the terminal.
+- <img src="assets/icons/npm.svg" alt="npm"> [@effect/ui-devtools](https://www.npmjs.com/package/@effect/ui-devtools) - Inspector, overlay, and MCP server for the `effect/ui` message log.
 - <img src="assets/icons/npm.svg" alt="npm"> [@effect/opentelemetry](https://www.npmjs.com/package/@effect/opentelemetry) - Export Effect spans, metrics, and logs through OpenTelemetry.
 - <img src="assets/icons/npm.svg" alt="npm"> [@effect/vitest](https://www.npmjs.com/package/@effect/vitest) - `it.effect`, `it.live`, `it.scoped`, and TestClock helpers for Vitest.
 - <img src="assets/icons/npm.svg" alt="npm"> [@effect/openapi-generator](https://www.npmjs.com/package/@effect/openapi-generator) - Generate Schema types, HTTP clients, and HttpApi modules from OpenAPI specs.
 - <img src="assets/icons/npm.svg" alt="npm"> [@effect/language-service](https://www.npmjs.com/package/@effect/language-service) - TypeScript language service plugin with Effect-specific diagnostics, quick fixes, and refactors.
 - <img src="assets/icons/npm.svg" alt="npm"> [@effect/tsgo](https://www.npmjs.com/package/@effect/tsgo) - TypeScript-Go build with the Effect language service compiled in. Includes an LSP-based linter.
 - <img src="assets/icons/npm.svg" alt="npm"> [@effect/eslint-plugin](https://www.npmjs.com/package/@effect/eslint-plugin) - ESLint rules for Effect projects, such as `dprint` formatting and no-import-from-barrel.
+- <img src="assets/icons/npm.svg" alt="npm"> [@effect/dprint](https://www.npmjs.com/package/@effect/dprint) - dprint plugin that stacks fluent method chains and groups imports in Effect code. Versioned separately from the core packages.
 - <img src="assets/icons/npm.svg" alt="npm"> [@effect/docgen](https://www.npmjs.com/package/@effect/docgen) - Documentation generator that type-checks the examples in JSDoc.
 - <img src="assets/icons/npm.svg" alt="npm"> [@effect/build-utils](https://www.npmjs.com/package/@effect/build-utils) - Build scripts used to package Effect libraries.
 
@@ -126,11 +135,17 @@ Third-party libraries that work next to Effect 4. An entry ending in <img src="a
 - <img src="assets/icons/github.svg" alt="GitHub"> [jarrednorrisdev/effect-atom-svelte](https://github.com/jarrednorrisdev/effect-atom-svelte) - Svelte 5 bindings for Effect Atom, published as `effect-atom-svelte`, with async atoms you can `await` in markup, server rendering with hydration, and atoms for RPC and HttpApi. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [nhattran998/tanstack-db-atom](https://github.com/nhattran998/tanstack-db-atom) - Atoms that wrap TanStack DB collections and queries.
 - <img src="assets/icons/github.svg" alt="GitHub"> [typeonce-dev/effect-xstate](https://github.com/typeonce-dev/effect-xstate) - XState actor integration for Effect Atom. <img src="assets/tags/v4.svg" alt="Effect v4">
-- <img src="assets/icons/github.svg" alt="GitHub"> [foldkit/foldkit](https://github.com/foldkit/foldkit) - Frontend framework built on Effect with the Elm Architecture (one Model, a Message union, a pure update, and Commands that wrap Effects), plus routing, accessible UI components, server rendering, and a DevTools MCP server for coding agents. [Site](https://foldkit.dev). <img src="assets/tags/v4.svg" alt="Effect v4">
+- <img src="assets/icons/github.svg" alt="GitHub"> [foldkit/foldkit](https://github.com/foldkit/foldkit) - Frontend framework built on Effect with the Elm Architecture (one Model, a Message union, a pure update, and Commands that wrap Effects), plus routing, accessible UI components, server rendering, and a DevTools MCP server for coding agents. [Site](https://foldkit.dev). Superseded by Effect UI for new projects. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [elianiva/foldcn](https://github.com/elianiva/foldcn) - shadcn/ui components ported to Foldkit.
 - <img src="assets/icons/github.svg" alt="GitHub"> [bjacobso/foldworks](https://github.com/bjacobso/foldworks) - Themeable components, a data grid, and a form builder for Foldkit, styled with StyleX. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [doeixd/foldkit-plus](https://github.com/doeixd/foldkit-plus) - Exposes a Foldkit app's Model and an allow-list of its Messages to agents through WebMCP, MCP, and A2A, plus forms, CRUD, sync, and server rendering packages. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [Aniket-508/foldocs](https://github.com/Aniket-508/foldocs) - Documentation site framework built on Foldkit. <img src="assets/tags/v4.svg" alt="Effect v4">
+- <img src="assets/icons/github.svg" alt="GitHub"> [shadcn-labs/shadcn-effect](https://github.com/shadcn-labs/shadcn-effect) - shadcn/ui components ported to Effect UI, installable with the shadcn CLI. [Site](https://shadcn-effect.com).
+- <img src="assets/icons/github.svg" alt="GitHub"> [satisfies-labs/effect-kinetic](https://github.com/satisfies-labs/effect-kinetic) - Motion animations for Effect UI covering enter, exit, gestures, viewport, and scroll. <img src="assets/tags/v4.svg" alt="Effect v4">
+- <img src="assets/icons/github.svg" alt="GitHub"> [nstudio/ns-effect-ui](https://github.com/nstudio/ns-effect-ui) - NativeScript hosts that render Effect UI components as native views on iOS, Android, macOS, Windows, and Linux. Built against the archived standalone `@effect/ui` preview, not `effect/ui` from 4.2. <img src="assets/tags/v4.svg" alt="Effect v4">
+- <img src="assets/icons/github.svg" alt="GitHub"> [tanvesh01/effect-swiftui](https://github.com/tanvesh01/effect-swiftui) - Renders Effect UI components in native SwiftUI apps on macOS and iOS. <img src="assets/tags/v4.svg" alt="Effect v4">
+- <img src="assets/icons/github.svg" alt="GitHub"> [wardiclabs/wardic](https://github.com/wardiclabs/wardic) - Animation engine with Motion's API, with packages for the DOM, Solid, Three.js, and Foldkit. [Site](https://wardic.dev). <img src="assets/tags/v4.svg" alt="Effect v4">
+- <img src="assets/icons/github.svg" alt="GitHub"> [frondruntime/sorus](https://github.com/frondruntime/sorus) - Reactive state library whose `@frondruntime/sorus-effect` package builds models on Effect Schema classes. Formerly Pinna. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [stefvw93/weft](https://github.com/stefvw93/weft) - Reactive DOM library where every node is an Effect.
 - <img src="assets/icons/github.svg" alt="GitHub"> [pigoz/effect-lsc](https://github.com/pigoz/effect-lsc) - Server-owned UI in the style of Phoenix LiveView: components run on the server as Effects, JSX describes the page, and browser events travel over a WebSocket and come back as DOM updates. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [ilhajs/ilha](https://github.com/ilhajs/ilha) - Isomorphic UI library that renders components on the server and hydrates only the interactive islands in the browser, with atoms for reactivity. <img src="assets/tags/v4.svg" alt="Effect v4">
@@ -160,7 +175,7 @@ Third-party libraries that work next to Effect 4. An entry ending in <img src="a
 ### Framework integrations
 
 - <img src="assets/icons/github.svg" alt="GitHub"> [voidhashcom/effect-query](https://github.com/voidhashcom/effect-query) - TanStack Query adapter that works with Effect RPC and HttpApi clients. <img src="assets/tags/v4.svg" alt="Effect v4">
-- <img src="assets/icons/github.svg" alt="GitHub"> [tiesen243/effect-tanstack-query](https://github.com/tiesen243/effect-tanstack-query) - Bridge Effect HttpApi clients into TanStack Query options. <img src="assets/tags/v4.svg" alt="Effect v4">
+- <img src="assets/icons/github.svg" alt="GitHub"> [tiesen243-alt/effect-tanstack-query](https://github.com/tiesen243-alt/effect-tanstack-query) - Bridge Effect HttpApi clients into TanStack Query options.
 - <img src="assets/icons/github.svg" alt="GitHub"> [EthanShoeDev/effect-tanstack-start](https://github.com/EthanShoeDev/effect-tanstack-start) - Serve Effect HttpApi from TanStack Start. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [artisanstreet/svelte-effect-runtime](https://github.com/artisanstreet/svelte-effect-runtime) - Effect runtime for Svelte components. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [RATIU5/sveltekit-effect-runtime](https://github.com/RATIU5/sveltekit-effect-runtime) - Wrappers for running Effect in SvelteKit handlers, loaders, and actions. <img src="assets/tags/v4.svg" alt="Effect v4">
@@ -222,7 +237,6 @@ Third-party libraries that work next to Effect 4. An entry ending in <img src="a
 - <img src="assets/icons/github.svg" alt="GitHub"> [just-be-dev/effect-typed-id](https://github.com/just-be-dev/effect-typed-id) - TypeID spec implementation. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [rjdellecese/effect-units](https://github.com/rjdellecese/effect-units) - Typed quantities and unit conversions checked by the type system. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [parischap/effect-libs](https://github.com/parischap/effect-libs) - Date and number parsing and formatting, sscanf and sprintf templating, pretty printing, and ANSI styles.
-- <img src="assets/icons/github.svg" alt="GitHub"> [overengineeringstudio/effect-utils](https://github.com/overengineeringstudio/effect-utils) - Utilities and integrations collected from the author's production apps. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [spencerbeggs/effected](https://github.com/spencerbeggs/effected) - Git, commands, and YAML services, the app plumbing Effect leaves to you. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [ayronforge/haversack](https://github.com/ayronforge/haversack) - Typed services for email, analytics, feature flags, payments, auth, and blob storage. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [nunofyobiz/effect-extras](https://github.com/nunofyobiz/effect-extras) - Convenience wrappers and data structures that fill gaps in core modules. <img src="assets/tags/v4.svg" alt="Effect v4">
@@ -252,7 +266,6 @@ Third-party libraries that work next to Effect 4. An entry ending in <img src="a
 - <img src="assets/icons/github.svg" alt="GitHub"> [jellologic/starrocks-sdk](https://github.com/jellologic/starrocks-sdk) - StarRocks SDK with Effect services, Stream Load, and a query builder.
 - <img src="assets/icons/github.svg" alt="GitHub"> [alphaiv-project/supabase-effect](https://github.com/alphaiv-project/supabase-effect) - Supabase JS client wrapper. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [fwal/effect-firebase](https://github.com/fwal/effect-firebase) - Firebase adapters for Effect.
-- <img src="assets/icons/web.svg" alt="Website"> [Cortex](https://cortex-vector.vercel.app) - Effect-native ORM for vector databases.
 - <img src="assets/icons/github.svg" alt="GitHub"> [Lucas-Bur/effect-memfs](https://github.com/Lucas-Bur/effect-memfs) - Platform-agnostic in-memory file system. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [leonitousconforti/eftar](https://github.com/leonitousconforti/eftar) - GNU ustar tar implementation on Effect streams. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/npm.svg" alt="npm"> [@neon/effect](https://www.npmjs.com/package/@neon/effect) - Neon SDK bindings with each API call as an Effect and each paginated list as a Stream. <img src="assets/tags/v4.svg" alt="Effect v4">
@@ -262,6 +275,8 @@ Third-party libraries that work next to Effect 4. An entry ending in <img src="a
 - <img src="assets/icons/github.svg" alt="GitHub"> [AVtheking/pg-replicator](https://github.com/AVtheking/pg-replicator) - PostgreSQL logical replication client for pgoutput, built on node-postgres. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [Vortex-Dimension-Digital/effect-bun-s3](https://github.com/Vortex-Dimension-Digital/effect-bun-s3) - Effect service for Bun's S3 client with typed errors, streaming uploads and downloads, and presigned URLs. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/web.svg" alt="Website"> [Effect Kit](https://effectkit.dev) - Redis, email, and object storage packages that expose infrastructure as Effect services with swappable Layers and typed errors. <img src="assets/tags/v4.svg" alt="Effect v4">
+- <img src="assets/icons/github.svg" alt="GitHub"> [julionav/effect-linq](https://github.com/julionav/effect-linq) - EF Core-style data access for PostgreSQL on Effect SQL, with LINQ queries as typed lambdas, change tracking, and migrations for Effect's Migrator. <img src="assets/tags/v4.svg" alt="Effect v4">
+- <img src="assets/icons/github.svg" alt="GitHub"> [ismailkarsli/TypeSQL](https://github.com/ismailkarsli/TypeSQL) - Type-safe raw SQL whose `@typesql/effect` adapter runs statements as Effects on an Effect SqlClient for PostgreSQL, SQLite, MySQL, and MariaDB.
 
 ### Local-first and sync
 
@@ -409,6 +424,7 @@ Third-party libraries that work next to Effect 4. An entry ending in <img src="a
 - <img src="assets/icons/github.svg" alt="GitHub"> [ccntrq/git-jira-branch](https://github.com/ccntrq/git-jira-branch) - Manage git branches for Jira tickets.
 - <img src="assets/icons/npm.svg" alt="npm"> [@crustjs/effect](https://www.npmjs.com/package/@crustjs/effect) - Effect adapter for [Crust](https://github.com/chenxin-yan/crust) CLI command actions, contexts, and errors. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [sshkeda/task](https://github.com/sshkeda/task) - Multithreaded task runner for CI and scripts with observable runs, built for Effect and Bun. <img src="assets/tags/v4.svg" alt="Effect v4">
+- <img src="assets/icons/github.svg" alt="GitHub"> [SeeThruHead/forkyard](https://github.com/SeeThruHead/forkyard) - Runs several checkouts of one repo side by side, each with its own copy of the service stack at its own `*.localhost` URL. <img src="assets/tags/v4.svg" alt="Effect v4">
 
 ### Service SDKs and API clients
 
@@ -437,6 +453,8 @@ Third-party libraries that work next to Effect 4. An entry ending in <img src="a
 - <img src="assets/icons/github.svg" alt="GitHub"> [nmnmcc/ability](https://github.com/nmnmcc/ability) - CASL-inspired permission checks. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [yielded-dev/auth](https://github.com/yielded-dev/auth) - Authentication, sessions, and identity workflows for Effect, published as `@yielded/auth`. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [ndungujan23/effect-logto](https://github.com/ndungujan23/effect-logto) - Effect client for Logto with typed Management, Account, and Experience APIs and verified webhooks. <img src="assets/tags/v4.svg" alt="Effect v4">
+- <img src="assets/icons/github.svg" alt="GitHub"> [leaderiop/qadi](https://github.com/leaderiop/qadi) - Authorization engine for RBAC, ABAC, and ReBAC policies with explainable decisions, field-level permissions, and React, HTTP, and SQL integrations. <img src="assets/tags/v4.svg" alt="Effect v4">
+- <img src="assets/icons/github.svg" alt="GitHub"> [monarcode/session-kit](https://github.com/monarcode/session-kit) - Schema-driven sessions for React with TanStack Router, React Router, Expo Router, and Next.js adapters, plus optional Effect support. [Site](https://session-kit.monarcode.dev). <img src="assets/tags/v4.svg" alt="Effect v4">
 
 ### Blockchain
 
@@ -684,7 +702,7 @@ Peer dependency stops at 3.x, or no commits since before the Effect 4 release ca
 ### Linting and code style
 
 - <img src="assets/icons/github.svg" alt="GitHub"> [Effect-TS/eslint-plugin](https://github.com/Effect-TS/eslint-plugin) - Official ESLint rules.
-- <img src="assets/icons/github.svg" alt="GitHub"> [Tradedal/biome-effect-linting-rules](https://github.com/Tradedal/biome-effect-linting-rules) - Biome Grit rules for Effect, published as `@catenarycloud/linteffect`.
+- <img src="assets/icons/github.svg" alt="GitHub"> [Tradedal/biome-effect-linting-rules](https://github.com/Tradedal/biome-effect-linting-rules) - Biome Grit rules for Effect, published as `linteffect`.
 - <img src="assets/icons/github.svg" alt="GitHub"> [mpsuesser/oxlint-plugin-effect](https://github.com/mpsuesser/oxlint-plugin-effect) - Opinionated oxlint plugin for <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [mpsuesser/effect-oxlint](https://github.com/mpsuesser/effect-oxlint) - Write oxlint custom rules with <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [cevr/effect-oxlint](https://github.com/cevr/effect-oxlint) - Strict, non-type-aware oxlint plugin that blocks Promise control flow and imperative failure handling in Effect code. <img src="assets/tags/v4.svg" alt="Effect v4">
@@ -717,7 +735,7 @@ Peer dependency stops at 3.x, or no commits since before the Effect 4 release ca
 - <img src="assets/icons/web.svg" alt="Website"> [Effect Playground](https://effect.website/play) - Official in-browser editor.
 - <img src="assets/icons/github.svg" alt="GitHub"> [kitlangton/visual-effect](https://github.com/kitlangton/visual-effect) - Interactive visualizations of Effect programs. [Site](https://effect.kitlangton.com).
 - <img src="assets/icons/web.svg" alt="Website"> [effect-atom visualizer](https://effect-atom.kitlangton.com) - Interactive examples for effect-atom, also by Kit Langton.
-- <img src="assets/icons/github.svg" alt="GitHub"> [topheman/effect-viz](https://github.com/topheman/effect-viz) - Runtime visualizer with fiber tree, timeline, and execution log. [Site](https://effect-viz.vercel.app).
+- <img src="assets/icons/github.svg" alt="GitHub"> [topheman/effect-viz](https://github.com/topheman/effect-viz) - Runtime visualizer with fiber tree, timeline, and execution log. [Site](https://effect-viz.vercel.app). Moved to Effect 4 in v4.0.0; the Effect 3 build is at [effect-viz-v3](https://effect-viz-v3.vercel.app).
 - <img src="assets/icons/web.svg" alt="Website"> [effect-ts.vercel.app playground](https://effect-ts.vercel.app/playground) - Browser-only playground with no server.
 - <img src="assets/icons/github.svg" alt="GitHub"> [srdjan/visual-effect-deno-ssr](https://github.com/srdjan/visual-effect-deno-ssr) - Interactive visualizations rendered server-side with Deno.
 
