@@ -53,3 +53,8 @@ Each entry links to a public source. Names alone are not enough to be listed.
 - <img src="assets/icons/article.svg" alt="Article"> [Thoughtworks](https://effect.website/blog/this-week-in-effect/60) - Put Effect on the Technology Radar after using it on client work.
 - <img src="assets/icons/article.svg" alt="Article"> [Expand AI](https://effect.website/blog/this-week-in-effect/140) - Built with Effect. Also named as a production adopter in [Reflections on Effect Days 2025](https://effect.website/blog/reflections-on-effect-days-2025).
 - <img src="assets/icons/podcast.svg" alt="Podcast"> [Anomaly](https://effect.website/podcast/episodes/effectifying-opencode-with-kit-langton/) - Podcast episode on migrating OpenCode to Effect.
+- <img src="assets/icons/article.svg" alt="Article"> [Neon](https://effect.website/blog/this-week-in-effect/145) - Rebuilt its MCP server on Effect and publishes `@neon/effect`.
+- <img src="assets/icons/article.svg" alt="Article"> [Academind](https://effect.website/blog/this-week-in-effect/145) - AI-native education platform built on Cloudflare, Alchemy, Foldkit, and Effect.
+- <img src="assets/icons/article.svg" alt="Article"> [Seavium](https://effect.website/blog/this-week-in-effect/147) - Back office runs on an Effect backend.
+- <img src="assets/icons/article.svg" alt="Article"> [Tamery](https://effect.website/blog/this-week-in-effect/147) - Rewrote its codebase in Effect.
+- <img src="assets/icons/article.svg" alt="Article"> [blunders.ai](https://effect.website/blog/effect-ui) - Migrated from React to Foldkit, then to Effect UI and effect-machine.
