@@ -99,6 +99,8 @@ Published from the Effect-TS/effect monorepo at the shared v4 version. Packages 
 - <img src="assets/icons/npm.svg" alt="npm"> [@effect/chat-slack](https://www.npmjs.com/package/@effect/chat-slack) - Slack adapter for `effect/chat`.
 - <img src="assets/icons/npm.svg" alt="npm"> [@effect/chat-discord](https://www.npmjs.com/package/@effect/chat-discord) - Discord adapter for `effect/chat`.
 - <img src="assets/icons/npm.svg" alt="npm"> [@effect/chat-whatsapp](https://www.npmjs.com/package/@effect/chat-whatsapp) - WhatsApp Cloud API adapter for `effect/chat`.
+- <img src="assets/icons/npm.svg" alt="npm"> [@effect/chat-teams](https://www.npmjs.com/package/@effect/chat-teams) - Microsoft Teams adapter for `effect/chat`.
+- <img src="assets/icons/npm.svg" alt="npm"> [@effect/chat-telegram](https://www.npmjs.com/package/@effect/chat-telegram) - Telegram Bot API adapter for `effect/chat`.
 - <img src="assets/icons/npm.svg" alt="npm"> [@effect/atom-react](https://www.npmjs.com/package/@effect/atom-react) - React bindings for the Atom reactive state module. The v3 predecessor is `@effect-atom/atom-react`, listed under Effect v3 legacy.
 - <img src="assets/icons/npm.svg" alt="npm"> [@effect/atom-solid](https://www.npmjs.com/package/@effect/atom-solid) - SolidJS bindings for Atom.
 - <img src="assets/icons/npm.svg" alt="npm"> [@effect/atom-vue](https://www.npmjs.com/package/@effect/atom-vue) - Vue bindings for Atom.
