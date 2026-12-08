@@ -366,6 +366,7 @@ Third-party libraries that work next to Effect 4. An entry ending in <img src="a
 - <img src="assets/icons/github.svg" alt="GitHub"> [advait/effect-durable-agent](https://github.com/advait/effect-durable-agent) - Redux-inspired durable agent framework on Effect, hosted on Cloudflare Durable Objects. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [jpowersdev/effect-agent](https://github.com/jpowersdev/effect-agent) - Drives the Claude Code and Codex CLIs from Effect with live, steerable, resumable sessions and one event stream. <img src="assets/tags/v4.svg" alt="Effect v4">
 
+- <img src="assets/icons/github.svg" alt="GitHub"> [fastagent-sh/fastagent](https://github.com/fastagent-sh/fastagent) - Durable TypeScript agent runtime with built-in HITL, isolated sandboxes, MCP, AG-UI, and A2A.
 ### Agent skills and rules
 
 - <img src="assets/icons/github.svg" alt="GitHub"> [Effect-TS/skills](https://github.com/Effect-TS/skills) - Official skills for skill-aware coding agents, including the [effect-v3-to-v4](https://www.skills.sh/effect-ts/skills/effect-v3-to-v4) migration skill.
