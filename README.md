@@ -6,7 +6,7 @@ Libraries, tools, apps, and learning material for [Effect](https://effect.websit
 
 Effect 4 is the current major. The list is split by it: Effect v4 core is what ships with Effect 4, Ecosystem libraries are third-party packages that work next to it, and Effect v3 legacy holds the packages that were merged into core plus libraries still pinned to `effect@3`. Tools, apps, examples, and learning resources follow.
 
-<img src="assets/pills/updated.svg" alt="Last updated 2026-12-07">
+<img src="assets/pills/updated.svg" alt="Last updated 2026-12-17">
 
 ## More
 
@@ -365,6 +365,7 @@ Third-party libraries that work next to Effect 4. An entry ending in <img src="a
 - <img src="assets/icons/github.svg" alt="GitHub"> [fdarian/ai-effect](https://github.com/fdarian/ai-effect) - Wrapper around the Vercel AI SDK that returns Effects, with streams as Effect Streams and typed `AiError` failures. [Docs](https://ai-effect.fdarian.com). <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [advait/effect-durable-agent](https://github.com/advait/effect-durable-agent) - Redux-inspired durable agent framework on Effect, hosted on Cloudflare Durable Objects. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [jpowersdev/effect-agent](https://github.com/jpowersdev/effect-agent) - Drives the Claude Code and Codex CLIs from Effect with live, steerable, resumable sessions and one event stream. <img src="assets/tags/v4.svg" alt="Effect v4">
+- <img src="assets/icons/github.svg" alt="GitHub"> [fastagent-sh/fastagent](https://github.com/fastagent-sh/fastagent) - Durable TypeScript agent runtime on Effect with human-in-the-loop approvals, pluggable sandboxes, MCP, AG-UI, and A2A.
 
 ### Agent skills and rules
 
