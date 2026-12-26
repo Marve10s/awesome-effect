@@ -196,6 +196,7 @@ Third-party libraries that work next to Effect 4. An entry ending in <img src="a
 - <img src="assets/icons/github.svg" alt="GitHub"> [nounder/effect-start](https://github.com/nounder/effect-start) - Declarative full-stack apps with Effect. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [justinwaite/react-router-effect](https://github.com/justinwaite/react-router-effect) - Wrapper for React Router framework mode route modules with Effect. <img src="assets/tags/v4.svg" alt="Effect v4">
 - <img src="assets/icons/github.svg" alt="GitHub"> [colecrouter/sveltekit-effect](https://github.com/colecrouter/sveltekit-effect) - Effect programs and Layers for SvelteKit server loads, actions, endpoints, hooks, and remote functions. <img src="assets/tags/v4.svg" alt="Effect v4">
+- <img src="assets/icons/github.svg" alt="GitHub"> [rashedInt32/effect-seam](https://github.com/rashedInt32/effect-seam) - Write Next.js App Router pages, layouts, server actions, and route handlers as Effect programs. <img src="assets/tags/v4.svg" alt="Effect v4">
 
 ### HTTP, RPC, and API
 
